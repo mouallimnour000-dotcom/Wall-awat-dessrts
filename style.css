@@ -1,0 +1,494 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+body {
+    background: #fef9f0;
+    color: #2d2a24;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.main-header {
+    background: #fff6ed;
+    padding: 1rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    border-bottom: 2px solid #f3e1c0;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #c47b4b;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #5e3a27;
+    transition: 0.2s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #e67e22;
+    border-bottom: 2px solid #e67e22;
+    padding-bottom: 4px;
+}
+
+.eco-badge {
+    background: #e9f5e6;
+    padding: 0.4rem 1rem;
+    border-radius: 40px;
+    font-size: 0.85rem;
+    color: #2b6e3c;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.eco-icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* FOOTER */
+.main-footer {
+    background: #2d2a24;
+    color: #f7e6cf;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto;
+    font-size: 0.85rem;
+}
+
+.footer-icon {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    margin: 0 4px;
+}
+
+/* ACCUEIL */
+.home-main {
+    max-width: 1300px;
+    margin: 2rem auto;
+    padding: 1rem 2rem;
+    flex: 1;
+}
+
+.home-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.home-left {
+    flex: 1;
+    min-width: 260px;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #c47b4b;
+    line-height: 1.2;
+}
+
+.hero-desc {
+    margin: 1.5rem 0;
+    font-size: 1.1rem;
+    color: #4a3b2f;
+}
+
+.home-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.feature {
+    background: #fff0e2;
+    padding: 0.5rem 1rem;
+    border-radius: 40px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.feature-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.btn-primary {
+    background: #e67e22;
+    color: white;
+    border: none;
+    padding: 0.9rem 2rem;
+    border-radius: 60px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background: #bf5e0e;
+}
+
+.home-right {
+    flex: 0.8;
+    text-align: center;
+    min-width: 260px;
+}
+
+.circle-img-container {
+    width: 280px;
+    height: 280px;
+    margin: 0 auto;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+    border: 5px solid #ffe0b5;
+}
+
+.circle-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.right-title {
+    margin-top: 1rem;
+    font-size: 1.6rem;
+    color: #b45f2b;
+}
+
+/* MENU GRILLE - 3 produits par ligne */
+.menu-container {
+    max-width: 1400px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.menu-header h1 {
+    font-size: 2.2rem;
+    color: #a16234;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+/* Responsive : 2 produits sur tablette, 1 sur mobile */
+@media (max-width: 900px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.product-card {
+    background: white;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+    border: 1px solid #f3e1c5;
+    transition: 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background: #f9ede0;
+}
+
+.product-info {
+    padding: 1rem 1.2rem 1.2rem;
+}
+
+.product-name {
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+
+.product-category {
+    font-size: 0.75rem;
+    color: #b97f54;
+    text-transform: uppercase;
+}
+
+.product-price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #c1662b;
+    margin: 0.5rem 0;
+}
+
+.counter-box {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 0.8rem 0;
+}
+
+.counter-btn {
+    background: #f7e5d4;
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 30px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.counter-btn img {
+    width: 18px;
+    height: 18px;
+}
+
+.quantity-val {
+    font-weight: 600;
+    min-width: 30px;
+    text-align: center;
+}
+
+.add-cart-btn {
+    width: 100%;
+    background: #e67e22;
+    border: none;
+    padding: 0.7rem;
+    border-radius: 40px;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.cart-icon-btn {
+    width: 20px;
+    height: 20px;
+}
+
+/* PAGE COMMANDES */
+.cart-main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1rem 2rem;
+}
+
+.cart-card {
+    background: white;
+    border-radius: 32px;
+    padding: 1.5rem;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+}
+
+.cart-item {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #efe2d2;
+}
+
+.cart-item-info {
+    flex: 2;
+}
+
+.cart-quantity {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 1rem;
+}
+
+.cart-quantity button {
+    background: #f1e1cf;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-quantity button img {
+    width: 14px;
+    height: 14px;
+}
+
+.cart-remove {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.cart-remove img {
+    width: 20px;
+    height: 20px;
+}
+
+.total-row {
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-align: right;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 2px dashed #e8cfb3;
+}
+
+.code-section {
+    margin-top: 2rem;
+    background: #fff8f0;
+    padding: 1rem;
+    border-radius: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-end;
+}
+
+.code-input {
+    flex: 2;
+    padding: 0.8rem;
+    border-radius: 40px;
+    border: 1px solid #ecdbbc;
+}
+
+.modal-btn {
+    background: #b97f54;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.3rem;
+    border-radius: 40px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.confirm-btn {
+    background: #2a7f49;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    border-radius: 32px;
+    padding: 1.5rem;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    right: 1rem;
+    top: 0.5rem;
+    font-size: 1.8rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.product-list-modal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.prod-item-modal {
+    border-bottom: 1px solid #f0e0cf;
+    padding: 6px;
+}
+
+/* RESPONSIVE global */
+@media (max-width: 720px) {
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .home-grid {
+        flex-direction: column-reverse;
+    }
+    .hero-title {
+        font-size: 2rem;
+    }
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}

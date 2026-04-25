@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commandes - Délices Sucrés</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
+</head>
+<body>
+<header class="main-header">
+    <div class="logo">
+        <img src="cake.svg" alt="Gâteau" class="logo-icon">
+        <span>Délices Sucrés</span>
+    </div>
+    <nav class="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="menu.html">Carte</a>
+        <a href="orders.html" class="active">Commandes</a>
+    </nav>
+    <div class="eco-badge">
+        <img src="arbre.svg" alt="feuille" class="eco-icon">
+        <span>livraison neutre</span>
+    </div>
+</header>
+
+<main class="cart-main">
+    <div class="cart-card">
+        <h2>🛒 Votre panier</h2>
+        <div id="cartItemsList"></div>
+        <div id="totalDisplay"></div>
+        <div class="code-section">
+            <input type="text" id="productCode" placeholder="Code produit ex: P1, P12..." class="code-input">
+            <input type="number" id="codeQty" value="1" min="1" style="width:80px; padding:0.6rem;">
+            <button id="addByCodeBtn" class="btn-primary" style="background:#b97f54;">
+                <img src="plus.svg" alt="+" style="width:14px;"> Ajouter par code
+            </button>
+            <button id="showProductListBtn" class="modal-btn">
+                <img src="list.svg" alt="📋" style="width:16px;"> Liste des produits (P1..P24)
+            </button>
+        </div>
+        <button id="confirmOrderBtn" class="btn-primary confirm-btn" style="margin-top:1rem; background:#2a7f49;">
+            <img src="vrai.svg" alt="✅" style="width:16px;"> Confirmer la commande
+        </button>
+    </div>
+</main>
+
+<footer class="main-footer">
+    <p>💳 Paiement sécurisé | total calculé automatiquement</p>
+</footer>
+
+<div id="productModal" class="modal">
+    <div class="modal-content">
+        <span class="modal-close">✖</span>
+        <h3>🔍 Tous les desserts (code & prix)</h3>
+        <div id="modalProductList" class="product-list-modal"></div>
+        <p style="margin-top:1rem; text-align:right;"><strong>💰 Prix unitaires</strong></p>
+    </div>
+</div>
+</body>
+</html>
